@@ -1,0 +1,8 @@
+cards.json
+cards.json.bak*
+*.bak*
+logs/
+screenlog.*
+.env
+__pycache__/
+.claude/

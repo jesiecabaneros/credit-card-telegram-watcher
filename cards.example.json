@@ -1,0 +1,76 @@
+{
+  "currency": "PHP",
+  "updated": "2026-01-01",
+  "brain": "/Users/YOU/brains/credit-cards",
+  "telegram_chat_id": "000000000",
+  "alert_window_days": 7,
+  "cards": [
+    {
+      "id": "gold-1234",
+      "name": "Sample Bank Gold Visa ****1234",
+      "aliases": ["1234", "gold", "visa"],
+      "statement_day": 20,
+      "due_day": 12,
+      "billed_due": 18500.0,
+      "minimum": 925.0,
+      "paid_this_cycle": 0.0,
+      "billed_as_of": "2026-01-01",
+      "credit_limit": 100000,
+      "total_payoff": 42000.0,
+      "payoff_exact": false,
+      "interest_monthly_pct": 3.0,
+      "hotline": "+63 2 0000 0000",
+      "pay_order": 1,
+      "warning": "",
+      "unbilled_exact": 0.0,
+      "related_loan": "",
+      "payoff_source": "statement",
+      "installments": [
+        {
+          "label": "Laptop 0% 12mo",
+          "ref": "INST-01",
+          "type": "zero_pct",
+          "principal": 36000.0,
+          "monthly": 3000.0,
+          "stage": 4,
+          "of": 12,
+          "payments_left": 8,
+          "remaining": 24000.0,
+          "rate_pct": 0.0
+        }
+      ]
+    }
+  ],
+  "loans": [
+    {
+      "id": "loan1",
+      "name": "Sample Personal Loan",
+      "aliases": ["personal loan", "loan1"],
+      "lender": "Sample Lender",
+      "kind": "personal",
+      "monthly": 3000.0,
+      "due_day": 5,
+      "term_months": 24,
+      "payments_made": 6,
+      "payments_left": 18,
+      "remaining_total": 54000.0,
+      "paid_this_cycle": 0.0,
+      "as_of": "2026-01-01",
+      "fixed_obligation": true,
+      "hotline": "",
+      "warning": "",
+      "unknowns": []
+    }
+  ],
+  "income": {
+    "weekly_amount": 20000.0,
+    "payday_weekday": 4,
+    "last_confirmed": "2026-01-01",
+    "history": []
+  },
+  "envelope": {
+    "balance": 0.0,
+    "allocations": {},
+    "updated": "2026-01-01"
+  }
+}
